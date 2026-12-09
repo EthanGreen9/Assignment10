@@ -2,6 +2,8 @@
 
 A REST API for managing tasks with user authentication, built with Node.js, Express, and SQLite.
 
+Deployed API: https://assignment10-xo8z.onrender.com
+
 ## Features
 
 - User registration and authentication
