@@ -86,9 +86,12 @@ app.get('/', (req, res) => {
         }
     });
 });
+// Middleware
+app.use(express.json());
 const cors = require('cors');
 app.use(cors());
 
+// JWT Authentication Middleware
 // AUTHENTICATION ROUTES
 
 // POST /api/register - Register new user
