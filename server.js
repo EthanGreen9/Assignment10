@@ -1,3 +1,6 @@
+
+
+// JWT Authentication Middleware
 const express = require('express');
 const bcrypt = require('bcryptjs');
 const jwt = require('jsonwebtoken');
@@ -9,6 +12,8 @@ const PORT = process.env.PORT || 3000;
 
 // Middleware
 app.use(express.json());
+const cors = require('cors');
+app.use(cors());
 
 // JWT Authentication Middleware
 function requireAuth(req, res, next) {
@@ -86,10 +91,7 @@ app.get('/', (req, res) => {
         }
     });
 });
-// Middleware
-app.use(express.json());
-const cors = require('cors');
-app.use(cors());
+
 
 // JWT Authentication Middleware
 // AUTHENTICATION ROUTES
