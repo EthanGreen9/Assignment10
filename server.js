@@ -64,7 +64,12 @@ app.get('/health', (req, res) => {
         timestamp: new Date().toISOString()
     });
 });
-
+app.get('/api/info', (req, res) => {
+    res.json({
+        name: 'Task Management API',
+        version: '1.0.0'
+    });
+});
 // Root endpoint
 app.get('/', (req, res) => {
     res.json({
